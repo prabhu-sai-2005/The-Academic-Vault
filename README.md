@@ -13,8 +13,9 @@ I enjoy learning new technologies, building projects, preparing structured study
 
 ### Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/prabhusai-kumbham/
+- 💼 LinkedIn: [Prabhu Sai Kumbham](https://www.linkedin.com/in/prabhusai-kumbham/)
 - ✍️ Hashnode: https://hashnode.com/@prabhu-sai-kumbham
+
 ---
 
 # 📚 The Academic Vault
